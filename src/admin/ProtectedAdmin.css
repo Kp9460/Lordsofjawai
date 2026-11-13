@@ -1,0 +1,27 @@
+.admin-auth-status {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  padding: 24px;
+  background: #11120f;
+  color: #f5f3ec;
+  text-align: center;
+}
+
+.admin-auth-status p {
+  max-width: 560px;
+  color: #ffb4b4;
+}
+
+.admin-auth-status button {
+  min-width: 140px;
+  padding: 10px 16px;
+  border: 1px solid #c5a66a;
+  border-radius: 6px;
+  background: #c5a66a;
+  color: #11120f;
+  cursor: pointer;
+}

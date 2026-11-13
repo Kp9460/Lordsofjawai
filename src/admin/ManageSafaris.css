@@ -1,0 +1,180 @@
+.manage-safaris {
+  width: 100%;
+  color: #f5f3ec;
+}
+
+.safari-admin-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.safari-admin-heading h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.safari-admin-heading p {
+  color: #b8b8ac;
+  font-size: 14px;
+}
+
+.safari-admin-heading span {
+  background: #20251b;
+  color: #c5a66a;
+  padding: 10px 16px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+.safari-price-info {
+  background: rgba(197, 166, 106, 0.08);
+  border: 1px solid rgba(197, 166, 106, 0.25);
+  border-radius: 10px;
+  padding: 15px 18px;
+  margin-bottom: 30px;
+  color: #c5a66a;
+  font-size: 14px;
+}
+
+.safari-admin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px;
+}
+
+.safari-admin-card {
+  background: #20251b;
+  border: 1px solid rgba(197, 166, 106, 0.15);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.safari-admin-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.safari-admin-card-content {
+  padding: 20px;
+}
+
+.safari-admin-card-content h3 {
+  font-size: 19px;
+  margin-bottom: 7px;
+}
+
+.safari-admin-card-content > p {
+  color: #b8b8ac;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.current-price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.current-price span {
+  color: #b8b8ac;
+  font-size: 13px;
+}
+
+.current-price strong {
+  color: #c5a66a;
+  font-size: 20px;
+}
+
+.safari-admin-card-content label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.price-update-box {
+  display: flex;
+  align-items: center;
+  background: #11120f;
+  border: 1px solid #45483d;
+  border-radius: 8px;
+  padding: 0 12px;
+  margin-bottom: 14px;
+}
+
+.price-update-box span {
+  color: #c5a66a;
+}
+
+.price-update-box input {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #f5f3ec;
+  font-size: 15px;
+}
+
+.safari-admin-card-content button {
+  width: 100%;
+  padding: 12px;
+  background: #c5a66a;
+  color: #11120f;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.safari-admin-card-content button:hover {
+  background: #d8bd86;
+}
+
+.safari-admin-card-content button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .safari-admin-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+.safari-message {
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 22px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.safari-message.success {
+  background: rgba(46, 160, 67, 0.12);
+  border: 1px solid rgba(46, 160, 67, 0.4);
+  color: #6fda85;
+}
+
+.safari-message.error {
+  background: rgba(220, 53, 69, 0.12);
+  border: 1px solid rgba(220, 53, 69, 0.4);
+  color: #ff8585;
+}
+
+.safari-message button {
+  margin-top: 10px;
+  padding: 9px 14px;
+  border: 1px solid rgba(197, 166, 106, 0.45);
+  border-radius: 6px;
+  background: #20251b;
+  color: #c5a66a;
+  cursor: pointer;
+}

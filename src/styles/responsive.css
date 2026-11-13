@@ -1,0 +1,19 @@
+@media (max-width: 768px) {
+  :root {
+    --section-spacing: 64px;
+  }
+
+  .container {
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --section-spacing: 48px;
+  }
+
+  .container {
+    width: 92%;
+  }
+}

@@ -1,0 +1,116 @@
+.admin-login {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  background:
+    linear-gradient(rgba(17, 18, 15, 0.9), rgba(17, 18, 15, 0.95)),
+    url("/images/hero-leopard.webp") center/cover;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 45px;
+  background: #20251b;
+  border: 1px solid rgba(197, 166, 106, 0.25);
+  border-radius: 12px;
+}
+
+.login-brand {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.login-brand span {
+  color: #c5a66a;
+  font-size: 22px;
+  letter-spacing: 4px;
+  font-weight: 700;
+}
+
+.login-brand p {
+  color: #b8b8ac;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 8px;
+}
+
+.login-card h1 {
+  font-size: 32px;
+  text-align: center;
+  color: #f5f3ec;
+}
+
+.login-subtitle {
+  color: #b8b8ac;
+  text-align: center;
+  font-size: 14px;
+  margin: 12px 0 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: #f5f3ec;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 13px;
+  background: #11120f;
+  border: 1px solid #45483c;
+  border-radius: 5px;
+  color: #f5f3ec;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #c5a66a;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  background: #c5a66a;
+  color: #11120f;
+  border: none;
+  border-radius: 5px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: #d8bd88;
+}
+
+.login-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-error {
+  color: #ff7777;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.login-footer {
+  text-align: center;
+  color: #888b7e;
+  font-size: 12px;
+  margin-top: 30px;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 30px 22px;
+  }
+}
