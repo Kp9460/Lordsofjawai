@@ -199,7 +199,6 @@ export const updateBookingStatus = async (req, res) => {
       });
     }
 
-    // Find and update booking
     const booking = await Booking.findByIdAndUpdate(
       id,
       { status },

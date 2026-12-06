@@ -1,0 +1,56 @@
+.hero {
+  --color-bg: var(--color-surface);
+  --hero-video-width: 100%;
+
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  height: 100svh;
+  max-height: 600px;
+  overflow: hidden;
+  background: var(--color-bg);
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: var(--hero-video-width);
+  height: 100%;
+  border-radius: 0;
+  object-fit: cover;
+  object-position: center 42%;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: var(--hero-video-width);
+  height: 100%;
+  border-radius: 0;
+  pointer-events: none;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    180deg,
+    rgba(17, 18, 15, 0.12) 0%,
+    rgba(17, 18, 15, 0.02) 42%,
+    rgba(17, 18, 15, 0.2) 100%
+  );
+}
+
+@media (max-width: 600px) {
+  .hero {
+    --hero-video-width: 100%;
+
+    min-height: 500px;
+    height: 100svh;
+    max-height: 700px;
+  }
+
+  .hero-background {
+    object-position: center;
+  }
+}

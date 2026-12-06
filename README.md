@@ -1,23 +1,45 @@
-# React + Vite
+# Lords of Jawai
 
-## Guest reviews
+## Project structure
 
-The website and admin panel use the backend API. Development uses
-`http://localhost:5000`; production uses the same origin by default. If the live
-backend has a separate domain, set `VITE_API_URL` to its public base URL when
-building the frontend.
+- `frontend/` — React and Vite website, static assets, and Vercel configuration.
+- `backend/` — Express API, database models, admin tools, and backend configuration.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Local development
 
-Currently, two official plugins are available:
+Run the API in one terminal:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```sh
+cd backend
+npm install
+# Copy .env.example to .env and fill in the backend secrets.
+npm run dev
+```
 
-## React Compiler
+Run the website in another terminal:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+cd frontend
+npm install
+# Copy .env.example to .env and set VITE_API_URL if needed.
+npm run dev
+```
 
-## Expanding the ESLint configuration
+The frontend uses `http://localhost:5000` for the API by default.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Deployment
+
+### Vercel frontend
+
+- Set the Vercel project's **Root Directory** to `frontend`.
+- Use the Vite framework preset, build command `npm run build`, and output directory `dist`.
+- Set `VITE_API_URL` to the public HTTPS origin of the deployed backend.
+- Set `VITE_SITE_URL` if the production website uses a custom domain; otherwise it defaults to `https://lordsofjawai.vercel.app`.
+
+### Backend service
+
+- Set the service's **Root Directory** to `backend`, install with `npm install`, and start with `npm start`.
+- Configure `MONGO_URI`, a `JWT_SECRET` of at least 32 characters, and the other required values listed in `backend/.env.example`.
+- Set `FRONTEND_URL=https://lordsofjawai.vercel.app` (or the custom website origin) so the API accepts website requests.
+- To send an SMS when an admin confirms a booking, set `TWILIO_ACCOUNT_SID`, `TWILIO_AUTH_TOKEN`, and either `TWILIO_FROM_NUMBER` or `TWILIO_MESSAGING_SERVICE_SID` in the backend host's environment settings.
+- To add the initial safari packages to the connected database, run `npm run seed:safaris` from `backend/`.

@@ -30,6 +30,22 @@ const safaris = [
     duration: "Full Day",
     image: "/images/full-day-safari.webp",
   },
+  {
+    name: "Birds & Temple Safari",
+    description:
+      "Explore Jawai's birdlife and visit local temples amid its striking granite landscapes.",
+    price: 0,
+    duration: "By Arrangement",
+    image: "/images/gallery/birds.webp",
+  },
+  {
+    name: "Village Culture Safari",
+    description:
+      "Experience the traditions, village life and rural landscapes of Jawai.",
+    price: 0,
+    duration: "By Arrangement",
+    image: "/images/gallery/culture.webp",
+  },
 ];
 
 const seedSafaris = async () => {
