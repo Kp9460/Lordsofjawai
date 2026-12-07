@@ -28,7 +28,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="footer-brand">
             <Link to="/" className="footer-logo">
-              <img src="/logo-transparent.png" alt="Lords of Jawai Leopard Safari" />
+              <img src="/logo.png" alt="Lords of Jawai Leopard Safari" />
             </Link>
 
             <p>

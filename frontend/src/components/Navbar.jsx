@@ -24,7 +24,7 @@ function Navbar() {
           <Link to="/" className="navbar-logo" onClick={closeMenu}>
             <img
               className="navbar-logo-image"
-              src="/logo-transparent.png"
+              src="/logo.png"
               alt="Lords of Jawai Leopard Safari"
             />
           </Link>

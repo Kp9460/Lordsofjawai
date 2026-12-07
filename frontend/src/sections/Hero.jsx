@@ -10,7 +10,6 @@ function Hero() {
         muted
         playsInline
         preload="metadata"
-        poster="/images/hero-leopard.webp"
         aria-hidden="true"
       >
         <source src="/mainvideo.mp4" type="video/mp4" />
