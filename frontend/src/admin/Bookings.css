@@ -191,21 +191,6 @@
   color: #f5f3ec;
 }
 
-.booking-delete-btn {
-  padding: 7px 12px;
-  background: rgba(230, 85, 85, 0.12);
-  color: #ff8585;
-  border: 1px solid rgba(230, 85, 85, 0.3);
-  border-radius: 5px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-.booking-delete-btn:hover {
-  background: #e05555;
-  color: white;
-}
-
 @media (max-width: 600px) {
   .bookings-heading {
     align-items: flex-start;

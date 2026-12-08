@@ -131,34 +131,6 @@ const Bookings = () => {
     }
   };
 
-  // Delete booking
-  const handleDelete = async (id) => {
-    const confirmDelete = window.confirm(
-      "Are you sure you want to delete this booking?"
-    );
-
-    if (!confirmDelete) return;
-
-    try {
-      const { response, data } = await requestJson(`/api/bookings/${id}`, {
-        method: "DELETE",
-        headers: {
-          Authorization: `Bearer ${token}`,
-        },
-      });
-
-      if (!response.ok) {
-        throw new Error(data.message || "Delete failed");
-      }
-
-      setBookings((previousBookings) =>
-        previousBookings.filter((booking) => booking._id !== id)
-      );
-    } catch (error) {
-      alert(error.message);
-    }
-  };
-
   if (loading) {
     return <p className="booking-message">Loading bookings...</p>;
   }
@@ -215,7 +187,6 @@ const Bookings = () => {
                 <th>Guests</th>
                 <th>Phone</th>
                 <th>Status</th>
-                <th>Action</th>
               </tr>
             </thead>
 
@@ -251,14 +222,6 @@ const Bookings = () => {
                     </select>
                   </td>
 
-                  <td>
-                    <button
-                      className="booking-delete-btn"
-                      onClick={() => handleDelete(booking._id)}
-                    >
-                      Delete
-                    </button>
-                  </td>
                 </tr>
               ))}
             </tbody>
